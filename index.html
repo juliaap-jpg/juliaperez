@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <!-- your metadata goes here in the "head" -->
+    <title>Julia Perez</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      :root {
+        --background-color: pink;
+        --header-color: red;
+        --main-background-color: purple;
+        --sidebar-background-color: blue;
+        --text-color: green;
+        --sidebar-text-color: yellow;
+        --font-size: 18px;
+        --font: Georgia, serif;
+        --header-font: Lucida Console, monospace;
+        --header-font-size: 80px;
+        --margin: 24px;
+        --padding: 18px;
+        --border: 3px solid orange;
+        --sidebar-width: 25vw;
+      }
+      
+      *{
+        box-sizing: border-box;
+      }
+      body {
+        background-color: var(--background-color);
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+        margin-top: 10px;
+        font-family: var(--font);
+        font-size: var(--font-size);
+        color: var(--text-color);      
+      }
+      
+      .gridcontainer {
+        width: 1200px;
+        display: grid;
+        grid-template: "header header" auto
+          "leftSidebar main" auto
+          "footer footer" auto 
+          / var(--sidebar-width) auto;
+        grid-gap: var(--margin);
+      }
+      
+      header{
+        grid-area: header;
+        background: var(--header-color);
+        border: var(--border);
+        padding: calc(var(--padding));
+        font-family: var(--header-font);
+        font-size: var(--header-font-size);
+        display: flex;
+        justify-content: center;
+      }
+      
+      main {
+        grid-area: main;
+        background-color: var(--main-background-color);
+        border: var(--border);
+        padding: calc(var(--padding) + 1rem);
+        line-height: 1.7rem;
+        overflow-y: scroll;   
+      }
+      
+      aside {
+        grid-area: aside;
+        border: var(--border);
+        background: var(--sidebar-background-color);
+        padding: var(--padding);
+        color: var(--sidebar-text-color);
+        font-size: var(--font-size);
+        max-width: 25vw;
+        overflow-x: scroll;
+        text-decoration: underline dotted;
+      }
+      
+      .sidecontent {
+        grid-area: leftSidebar;
+      }
+      
+      .icon {
+        display: flex;
+        justify-content: center;
+      }
+      .icon img{
+        max-width: calc(var(--sidebar-width) - 3rem);
+      }
+      
+      
+      li {
+        margin: 2rem 0;
+      }
+      
+      footer {
+        grid-area: footer;
+        padding: var(--padding);
+        display: flex;
+        justify-content: center;
+        text-decoration: underline;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div class="gridcontainer">
+      <header>
+        <h1>Julia Perez</h1>
+      </header>
+      <aside class="sidecontent">
+        <div class="icon">
+          <img src="https://coffbeanie.neocities.org/aboutmegif.gif">
+        </div>
+        <div class="navcontent">
+          <nav>
+            <ul>
+              <li>Main</li>
+              <li>About</li>
+              <li>Illustrations</li>
+              <li>Art Direction</li>
+              <li>Creative Writing</li>
+              <li>Video Editing</li>
+              <li>CV</li>
+              <li>Instagram</li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+
+      <main id="maincontent">
+        <section>
+          <p>
+            Julia Perez, or CoffBeanie(Art) online, is a writer, artist, and web designer who deals in telling stories across different mediums. While she enjoys telling stories in traditional mediums such as illustrations, graphic novels, and short stories, she also deals in making her worlds interactive and immersive through websites that not only convey information, but allows people to know what it is like to be a part of the world. She also enjoys studying online fandom culture and how art stems from passion for stories that aren’t entirely our own.
+            <br>
+            Julia enjoys sharing her stories in the form of graphic novels, and she is currently developing a graphic novel, titled Living and Waking. She also enjoys exploring different facets of her characters and worlds through short stories. A short story revolving around a character from Living and Waking will soon be published in Haunted Word Press. She is also developing a website to share art and updates on Living and Waking, her digital illustrations, and other projects.
+            <br>
+            Of all the mediums she deals in, Julia tends to lean towards illustration, but she continually returns to web design to hopefully share her stories and characters in new and unique ways. She mainly deals in fictional works, especially within fantasy and horror but she is willing to try writing in any genre in hopes of bringing something new to the table.
+
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <div>
+          <a href="mailto:2024.julia.perez@gmail.com">Contact me</a> | Credits if need be | <a href="http://coffbeanie.neocities.org/"> for kool ppl ONLY!!!!</a>
+        </div>
+      </footer>
+
+    </div>
+    
+
+
+  </body>
+</html>
